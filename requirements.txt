@@ -1,0 +1,2 @@
+matplotlib==3.11.0
+polars==1.41.2
